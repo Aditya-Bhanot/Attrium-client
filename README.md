@@ -1,2 +1,3 @@
-# Attrium-client
-Best client ever
+# Attrium Releases
+
+Official release binaries for Attrium Client.
